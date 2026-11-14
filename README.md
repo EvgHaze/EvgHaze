@@ -28,9 +28,7 @@ Python, TypeScript, C++.
 
 #### 🎮 Reverse engineering & game ports
 
-- **[GTA: Vice City Stories — native macOS arm64 port](https://github.com/gothamor/gta-vcs-recomp/pull/30)** — Apple clang + ThinLTO, MoltenVK backend, profiler, PGO. +923 / −82, upstream pull request open.
-- **[gta-vcs-recomp](https://github.com/EvgHaze/gta-vcs-recomp)** — my fork; the `macos-arm64` branch holds it.
-- **Need for Speed: SHIFT recompiler** — Xenon PPC with VMX128 translated to C++ and built for arm64 using [XenonRecomp](https://github.com/hedge-dev/XenonRecomp), a ported GPL runtime and a differential harness that checks each translated function against the original instruction stream. *(private)*
+-----
 
 Most of the list is private: work done for a business stays off GitHub, and a game image cannot be redistributed with the code. What clears both rules lands here.
 
