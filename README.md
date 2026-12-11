@@ -17,6 +17,10 @@ Python, TypeScript, C++.
 - **Order Radar / Chat Monitor / Price Monitor** — monitors over chats and prices: new orders, leads and price moves, reported when they happen. *(private)*
 - **gh-radar** — new console-game recompilations from the GitHub Search API and Reddit feeds, scored and delivered as a digest. *(private)*
 
+#### 🧾 EU compliance tooling
+
+- **SellComply** — free GPSR/EPR compliance check and a 24-language product-label generator for sellers shipping into the EU, plus a paid documentation pack. Open dataset of the 27 national producer registers (CC BY 4.0). Astro, static, client-side tools, crypto checkout. → [evghaze.github.io/sellcomply](https://evghaze.github.io/sellcomply/) · [dataset](https://github.com/EvgHaze/eu-epr-registers)
+
 #### 📊 Prediction markets
 
 - **Polyx** — answers one question about a Polymarket contract: is it mispriced, and by how much. It reads the resolution rules and flags a change mid-market, turns its own probability into an edge after fees and spread, and prints the stake a quarter-Kelly allows. No keys, no orders: trades stay on paper until a strategy has out-of-sample numbers behind it. React and Hono on Cloudflare Workers, Russian interface. *(not on GitHub yet)*
@@ -37,3 +41,4 @@ Most of the list is private: work done for a business stays off GitHub, and a ga
 ### 🔗 Links
 
 - **GitHub:** [github.com/EvgHaze](https://github.com/EvgHaze)
+- **SellComply:** [eu compliance tools](https://evghaze.github.io/sellcomply/)
